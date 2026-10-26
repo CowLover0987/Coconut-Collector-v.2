@@ -1,0 +1,16 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+[System.Serializable]
+public class PlayerData
+{
+    public int level;
+    public bool isMuted;
+
+    public PlayerData(PlayerController player)
+    {
+        level = player.level;
+        isMuted = player.isMuted;
+    }
+}
+

@@ -1,0 +1,9 @@
+This week's project was a continuation of last week's 3D platformer for an andriod device but with a few additions including tailoring for use on an IOS device along with; a save and load system, additional level(s) and a new mechanic.
+
+Starting of with adjusting the UI for different mobile devices including the possiblities of floating from facing camera which could block UI elements. Using the different screen sizes and scales in the simulator the Unit provides for simulating the game on mobile devices of different types. These changes were also taken into account when adding in new UI elements for the new mechanics and systems.
+
+I created an entire new level but following the same style as the fist since the goal for this game was a multi-level offline game, so each level would be different but all following the same goal of collecting coconuts to pass the level, some coconuts of which are more hidden than others. I kept the levels on the same scene so that the player can see the island, making it really look like a landscape of islands rather than an island in the middle of knowhere each time.
+
+The new game mechanic I added was background music with a mute option, testing the game myself I found the silence bothering with the action of the game. Adding an upbeat tune in the background just allow for their to be some sound and if the player does not wish it to be there, they can easily mute it with the toggle on screen.
+
+The save system I added came from a previous project I created, the save data saves the player level and their background music preferance, loading the game with load the last save and which level the player was on, so long as they remebered to save themselves. The save system is a manual system, not an autosave but in future that would be the next logical step.
